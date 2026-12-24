@@ -1,8 +1,22 @@
-# OxidCloud
+<p align="center">
+  <img src="marketing/mockups/02-github-social-banner.png" alt="OxidCloud — Native SoundCloud Studio for macOS" width="100%" />
+</p>
 
-A modern, studio-grade **native macOS SoundCloud client** written in **Swift 6**, **SwiftUI**, **AVFoundation**, and **CoreAudio**.
+<h1 align="center">OxidCloud</h1>
 
-Zero Electron. Zero browser tabs. Ad-free playback, real-time 10-band EQ & DSP effects, Offline Mode, Synced Lyrics, Moments, Oxid Wave, Official Stations, Social Profiles, Direct Messages, and Creator Studio — all in a ~7 MB native Apple Silicon app.
+<p align="center">
+  <strong>A modern, studio-grade native macOS SoundCloud client</strong> written in <strong>Swift 6</strong>, <strong>SwiftUI</strong>, <strong>AVFoundation</strong>, and <strong>CoreAudio</strong>.<br/>
+  Zero Electron. Zero browser tabs. Ad-free playback, 10-band EQ &amp; DSP effects, Offline Mode, Synced Lyrics, Moments, Oxid Wave, and Creator Studio — all in a ~7 MB native Apple Silicon app.
+</p>
+
+<p align="center">
+  <img src="marketing/mockups/01-web-hero-showcase.png" alt="OxidCloud Discover & Menu Bar Mini-Player" width="49%" />
+  <img src="marketing/mockups/03-studio-eq-stage-showcase.png" alt="Oxid Stage & 10-Band CoreAudio EQ & FX" width="49%" />
+</p>
+<p align="center">
+  <img src="marketing/mockups/07-oxid-wave-moments.png" alt="Oxid Wave & 30-Second Moments" width="49%" />
+  <img src="marketing/mockups/08-creator-studio-themes.png" alt="Creator Studio & 8 Native Themes" width="49%" />
+</p>
 
 ---
 
